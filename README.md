@@ -11,15 +11,6 @@ I'm a Computer Science graduate (2025) and CDAC PG-DAC certified developer inter
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ayushp07&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushp07&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
----
-
 ### 🛠️ Tech Stack
 
 **Languages:**  
@@ -72,6 +63,15 @@ A trip planning application developed using Spring Boot and Angular.
 
 - LinkedIn: https://www.linkedin.com/in/ayushcgp
 - GitHub: https://github.com/Ayushp07
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayushp07&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushp07&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
 
 ---
 
