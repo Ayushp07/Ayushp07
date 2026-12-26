@@ -11,25 +11,6 @@ I'm a Computer Science graduate (2025) and CDAC PG-DAC certified developer inter
 
 ---
 
-### 🛠️ Tech Stack
-
-**Languages:**  
-Java | SQL | JavaScript | HTML5 | CSS3
-
-**Backend:**  
-Spring Boot | Hibernate | Spring Security | REST APIs
-
-**Frontend:**  
-React.js | Angular
-
-**Database:**  
-MySQL
-
-**Tools:**  
-Git | GitHub | Maven | Postman
-
----
-
 ### 🚀 Featured Projects
 
 #### 🏠 StayNJoy – Online Accommodation Portal
@@ -52,13 +33,6 @@ A trip planning application developed using Spring Boot and Angular.
 
 ---
 
-### 🎓 Education
-
-- **B.Tech – Computer Science & Engineering** | 2025
-- **Post Graduate Diploma in Advanced Computing (PG-DAC)**
-
----
-
 ### 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/ayushcgp
@@ -69,8 +43,8 @@ A trip planning application developed using Spring Boot and Angular.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ayushp07&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushp07&layout=compact&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayushp07&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushp07&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ---
